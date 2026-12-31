@@ -1,0 +1,11 @@
+{
+  "name": "verification-loop",
+  "version": "0.1.0",
+  "description": "Audit and tighten a repo's verification loop for coding agents: lean tests, fast checks, and robust coverage.",
+  "author": {
+    "name": "CLYEH"
+  },
+  "homepage": "https://github.com/CLYEH/yforce",
+  "repository": "https://github.com/CLYEH/yforce",
+  "keywords": ["verification", "testing", "e2e", "property-testing", "tla"]
+}

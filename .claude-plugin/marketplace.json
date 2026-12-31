@@ -1,0 +1,23 @@
+{
+  "name": "yforce",
+  "owner": {
+    "name": "CLYEH"
+  },
+  "metadata": {
+    "description": "Personal collection of skills and plugins useful for development, installable in Claude Code and other SKILL.md harnesses.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "verification-loop",
+      "source": "./plugins/verification-loop",
+      "description": "Audit and tighten a repo's verification loop for coding agents: lean tests, fast checks, and robust coverage.",
+      "version": "0.1.0",
+      "author": {
+        "name": "CLYEH"
+      },
+      "keywords": ["verification", "testing", "e2e", "property-testing", "tla"],
+      "category": "productivity"
+    }
+  ]
+}
