@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "verification-loop",
+  "displayName": "Verification Loop",
+  "version": "0.1.0",
+  "description": "Audit and tighten a repo's verification loop for coding agents: lean tests, fast checks, and robust coverage.",
+  "author": {
+    "name": "CLYEH",
+    "url": "https://github.com/CLYEH"
+  },
+  "homepage": "https://github.com/CLYEH/yforce",
+  "repository": "https://github.com/CLYEH/yforce",
+  "keywords": ["verification", "testing", "e2e", "property-testing", "tla"],
+  "suggestedPrompts": [
+    "Audit this repo's verification loop and report what to prune, speed up, and add.",
+    "The test suite is too slow and noisy for agent iteration. Tighten it.",
+    "Find coverage gaps that unit tests will not catch before merge."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "yforce",
+  "description": "Personal collection of skills and plugins useful for development.",
+  "owner": {
+    "name": "CLYEH"
+  },
+  "plugins": [
+    {
+      "name": "verification-loop",
+      "description": "Audit and tighten a repo's verification loop for coding agents: lean tests, fast checks, and robust coverage.",
+      "category": "productivity",
+      "source": "./plugins/verification-loop",
+      "version": "0.1.0",
+      "author": {
+        "name": "CLYEH"
+      },
+      "keywords": ["verification", "testing", "e2e", "property-testing", "tla"]
+    }
+  ]
+}

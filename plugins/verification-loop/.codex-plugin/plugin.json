@@ -1,0 +1,28 @@
+{
+  "name": "verification-loop",
+  "version": "0.1.0",
+  "description": "Audit and tighten a repo's verification loop for coding agents: lean tests, fast checks, and robust coverage.",
+  "author": {
+    "name": "CLYEH"
+  },
+  "homepage": "https://github.com/CLYEH/yforce",
+  "repository": "https://github.com/CLYEH/yforce",
+  "keywords": ["verification", "testing", "e2e", "property-testing", "tla"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Verification Loop",
+    "shortDescription": "Tighten agent verification",
+    "longDescription": "Audit a repository's tests and checks so coding agents can verify their work: prune noisy tests, speed up lint and CI, and add E2E, property tests, QA, or model checking where they pay off.",
+    "developerName": "CLYEH",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Audit tests coupled to implementation details, unrealistic mocks, and out-of-scope coverage",
+      "Speed up lint and test runs that agents repeat on every turn",
+      "Recommend E2E, property tests, QA agents, or TLA+ when discrete tests leave gaps"
+    ],
+    "defaultPrompt": [
+      "Audit this repo's verification loop and report what to prune, speed up, and add.",
+      "The test suite is too slow and noisy for agent iteration. Tighten it."
+    ]
+  }
+}
